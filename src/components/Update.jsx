@@ -12,7 +12,7 @@ function Update() {
 
   const handlePut = async () => {
     try {
-      const resp = await axios.put(`http://localhost:3000/expenses/${expense.id}`, {
+      const resp = await axios.put(`https://assignment-backend-opyp.onrender.com/expenses/${expense.id}`, {
         name: expense.name,
         amount: expense.amount,
       });

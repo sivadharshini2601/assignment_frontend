@@ -7,7 +7,7 @@ function Home() {
 
   const handleGet = async () => {
     try {
-      const resp = await axios.get("http://localhost:3000/expenses");
+      const resp = await axios.get("https://assignment-backend-opyp.onrender.com/expenses");
       console.log(resp.data);
       setData(resp.data);
       setMsg(resp.data.msg);

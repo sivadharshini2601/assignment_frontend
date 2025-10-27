@@ -18,7 +18,7 @@ function Add() {
     }
 
     try {
-      const resp = await axios.post("http://localhost:3000/expenses", {
+      const resp = await axios.post("https://assignment-backend-opyp.onrender.com/expenses", {
         id: parseInt(expense.id),
         category: expense.category.trim(),
         amount: parseFloat(expense.amount),

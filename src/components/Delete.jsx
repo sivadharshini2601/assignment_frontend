@@ -12,7 +12,7 @@ function Delete() {
     }
 
     try {
-      const resp = await axios.delete(`http://localhost:3000/expenses/${expenseId}`);
+      const resp = await axios.delete(`https://assignment-backend-opyp.onrender.com/expenses/${expenseId}`);
       setMsg(resp.data.msg);
       setExpenseId("");
     } catch (e) {
